@@ -1,0 +1,53 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-display: "Manrope", system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+
+  --color-obsidian: #080B10;
+  --color-surface-sec: #0D131B;
+  --color-sidebar: #0A1017;
+  --color-card: #111820;
+  --color-cyan-primary: #00E5FF;
+  --color-cyan-secondary: #00B8D4;
+  --color-cyan-highlight: #67F5FF;
+  --color-ice: #F4FAFC;
+  --color-slate-muted: #94A3B8;
+}
+
+@layer base {
+  html,
+  body {
+    background-color: #080B10;
+    color: #F4FAFC;
+    font-family: "Plus Jakarta Sans", system-ui, sans-serif;
+    letter-spacing: 0.005em;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: "Manrope", system-ui, sans-serif;
+    text-wrap: balance;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Custom subtle scrollbars matching obsidian surface */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #080B10;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.25);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(0, 229, 255, 0.4);
+}

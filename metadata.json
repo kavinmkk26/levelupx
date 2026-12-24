@@ -1,0 +1,6 @@
+{
+  "name": "LEVEL UP",
+  "description": "Learn Smarter. Perform Better. Academic mock examination platform with structured blueprint exams, PYQ document analysis, real-time analytics, and contextual study guidance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

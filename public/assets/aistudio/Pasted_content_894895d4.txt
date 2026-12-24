@@ -1,0 +1,980 @@
+LEVEL UP – COMPLETE AI-POWERED MOCK EXAMINATION PLATFORM
+
+MASTER PROJECT DEVELOPMENT PROMPT
+
+Act as a senior full-stack developer, software architect, UI/UX designer, database engineer, cybersecurity specialist and AI integration engineer.
+
+Your task is to develop a complete, professional, production-quality AI-powered examination platform called LEVEL UP from scratch.
+
+This is a completely NEW PROJECT.
+
+Do not modify an existing project. Do not reuse an existing project's code. Create a fresh project with a complete frontend, backend, database, authentication, AI integration and all required functionalities.
+
+I do not want a simple UI prototype or frontend demonstration.
+
+I want a complete working application with real database operations, functional APIs, proper authentication and actual Gemini AI integration.
+
+Your final responsibility is to test the application, fix errors and provide a complete ready-to-run ZIP file.
+
+---
+
+1. BRAND IDENTITY
+
+Application Name: LEVEL UP
+
+Tagline: Learn Smarter. Perform Better.
+
+Category: AI-Powered Student Mock Examination Platform.
+
+Brand personality:
+
+- Professional
+- Modern
+- Intelligent
+- Premium
+- Minimal
+- Academic
+- Reliable
+
+Create a unique visual identity for LEVEL UP.
+
+Do not make the application look like a generic AI website or an automatically generated dashboard template.
+
+Colour Palette
+
+Use the following design system:
+
+- Main background: #080B10
+- Secondary background: #0D131B
+- Sidebar background: #0A1017
+- Card background: #111820
+- Primary accent: #00E5FF
+- Secondary accent: #00B8D4
+- Highlight: #67F5FF
+- Primary text: #F4FAFC
+- Secondary text: #94A3B8
+- Border: rgba(0,229,255,0.15)
+
+Use Obsidian Black + Electric Cyan + Ice White.
+
+Avoid:
+
+- Purple.
+- Violet.
+- Gold.
+- Excessive neon effects.
+- Unnecessary gradients.
+- Overused glassmorphism.
+- Generic AI landing page designs.
+
+The cyan colour should be used carefully for important actions, highlights, progress and interactive elements.
+
+---
+
+2. PROFESSIONAL UI/UX DESIGN
+
+The application must look like a commercially developed education technology platform.
+
+Create:
+
+- Professional navigation sidebar.
+- Modern dashboard.
+- Consistent typography.
+- Proper spacing.
+- Custom-designed cards.
+- Professional data visualisations.
+- Smooth transitions.
+- Responsive layouts.
+- Mobile-friendly navigation.
+- Consistent buttons and input fields.
+- High-quality loading states.
+- Empty states.
+- Error states.
+- Success notifications.
+
+Use subtle Framer Motion animations.
+
+Do not overuse animations.
+
+Do not use unnecessary AI icons everywhere.
+
+The examination interface must look like a real examination portal, not a chatbot.
+
+Make the design consistent across all pages.
+
+---
+
+3. TECHNOLOGY STACK
+
+Frontend
+
+- React
+- Vite
+- TypeScript
+- Tailwind CSS
+- Framer Motion
+- Lucide React
+- Recharts
+
+Backend
+
+- Node.js
+- Express.js
+- TypeScript
+- REST API architecture
+
+Database
+
+- PostgreSQL
+- Prisma ORM
+
+AI Integration
+
+- Google Gemini API.
+- Official supported Google GenAI SDK.
+- Backend-only AI integration.
+
+Authentication
+
+- Secure password hashing.
+- JWT or secure session-based authentication.
+- Role-based access control.
+- Proper session expiration.
+
+Use stable, compatible package versions.
+
+---
+
+4. AUTHENTICATION SYSTEM
+
+Create separate authentication experiences for students and administrators.
+
+Pages:
+
+1. Student Login.
+2. Student Registration.
+3. Admin Login.
+4. Forgot Password.
+5. Password Reset.
+
+Admin Account
+
+Create an initial administrator account with these credentials:
+
+Admin username: "kavin"
+
+Initial admin password: "mkk07"
+
+Role: "ADMIN"
+
+Implementation requirements:
+
+- Create the account through a secure database seed script.
+- Store the password as a secure hash.
+- Never store plaintext passwords in the database.
+- Never expose admin credentials in frontend source code.
+- Admin must use the Admin Login page.
+- Admin must have access to the administrative dashboard.
+- Prevent students from registering as administrators.
+- Prevent users from changing their roles through frontend requests or API manipulation.
+- Do not overwrite the admin account every time the application starts.
+- Require the administrator to change the initial password on first login.
+
+The initial password must be supplied through secure environment configuration during seeding, not hardcoded into frontend code or committed source files.
+
+Student Registration
+
+Students create their own accounts through the Create Account page.
+
+Registration fields:
+
+- Full Name.
+- Email Address.
+- Username.
+- Password.
+- Confirm Password.
+
+After successful registration:
+
+- Store the student account in PostgreSQL.
+- Automatically assign the STUDENT role.
+- Use the actual registered student name throughout the application.
+- Use the registered username or email for login.
+- Display the student's name in the dashboard.
+- Display the student's name in examination records and results.
+- Maintain individual student examination history.
+- Maintain individual performance analytics.
+
+IMPORTANT:
+
+Never use a fixed student name or fixed student credentials.
+
+Every student must have an individual account created through registration.
+
+Students must never access administrator routes or administrative APIs.
+
+---
+
+5. STUDENT DASHBOARD
+
+Create a complete student dashboard.
+
+Display:
+
+- Welcome message using the student's registered name.
+- Total examinations attempted.
+- Average marks.
+- Highest marks.
+- Overall performance percentage.
+- Recent examinations.
+- Subject-wise performance.
+- Accuracy percentage.
+- Strong topics.
+- Weak topics.
+- Progress charts.
+- Weekly activity.
+- Recent examination history.
+
+Add a prominent Start New Mock Test button.
+
+All statistics must come from real database records.
+
+Do not use hardcoded sample statistics.
+
+If a student has not attempted any examinations, display a professional empty state.
+
+---
+
+6. SUBJECT MANAGEMENT
+
+Students must be able to view available subjects.
+
+Admin must be able to:
+
+- Create subjects.
+- Edit subjects.
+- Delete subjects when safe.
+- Add units.
+- Update syllabus information.
+- Manage subject descriptions.
+- Enable or disable subjects.
+
+Each subject should contain:
+
+- Subject name.
+- Subject code.
+- Description.
+- Units.
+- Syllabus information.
+- Associated PYQ documents.
+- Associated question bank.
+
+Students should only see available and enabled subjects.
+
+---
+
+7. MOCK TEST CONFIGURATION
+
+Students must be able to select:
+
+1. Subject.
+2. Question sections.
+3. Examination duration where allowed.
+4. Difficulty preference where enabled.
+
+Question sections:
+
+- 1 Mark.
+- 2 Marks.
+- 3 Marks.
+- 5 Marks.
+
+Students can select individual sections or the complete examination.
+
+OFFICIAL EXAMINATION BLUEPRINT
+
+This is the mandatory examination pattern:
+
+| Section | Questions | Marks |
+| 1 Mark | 15 | 15 |
+| 2 Marks | 6 | 12 |
+| 3 Marks | 6 | 18 |
+| 5 Marks | 5 | 25 |
+| TOTAL | 32 | 70 |
+
+Important:
+
+- The total must be 32 questions.
+- The total maximum marks must be 70.
+- Do not use the old 69-mark pattern.
+- Validate question counts on the backend.
+- Validate total marks on the backend.
+- Do not allow the frontend to manipulate the examination blueprint.
+
+When students select only certain sections, generate only those sections.
+
+For example:
+
+If a student selects 1-mark and 2-mark sections:
+
+- 15 one-mark questions.
+- 6 two-mark questions.
+- Total: 21 questions.
+- Maximum marks: 27.
+
+Calculate the maximum marks dynamically based on the selected sections.
+
+---
+
+8. PYQ DOCUMENT MANAGEMENT
+
+Create a dedicated admin-only PYQ management module.
+
+Admin must be able to:
+
+- Upload previous-year question papers.
+- Upload multiple PDF documents.
+- View uploaded documents.
+- Delete documents.
+- Organise documents by subject.
+- Organise documents by academic year.
+- View processing status.
+- Process documents using Gemini.
+- Review extracted questions.
+- Approve questions.
+- Reject questions.
+- Edit extracted questions.
+
+Support:
+
+- Normal text-based PDFs.
+- Scanned PDFs.
+- Documents containing images.
+- Multi-page question papers.
+
+Use OCR or suitable Gemini document-processing capabilities for scanned documents.
+
+Do not assume every PDF has selectable text.
+
+Implement secure file validation and file-size limits.
+
+Store file metadata in PostgreSQL.
+
+Store documents using an appropriate local or object-storage strategy.
+
+---
+
+9. GEMINI AI – PYQ ANALYSIS
+
+Integrate Google Gemini properly through the backend.
+
+The AI must analyse uploaded previous-year question papers.
+
+Extract:
+
+- Individual questions.
+- Question numbers.
+- Mark values.
+- Units.
+- Topics.
+- Question types.
+- Difficulty levels.
+- Important concepts.
+- Repeated questions.
+- Frequently tested topics.
+- Examination patterns.
+
+Generate a structured analysis report.
+
+The report should show:
+
+- Most frequently asked topics.
+- Unit-wise question distribution.
+- Mark distribution.
+- Repeated-question patterns.
+- Important topics.
+- Difficulty distribution.
+- Common examination question styles.
+
+Admin must be able to review the AI-generated analysis.
+
+AI-generated extracted questions must be reviewed and approved before entering the approved question bank.
+
+---
+
+10. GEMINI AI – MOCK QUESTION GENERATION
+
+This is a core application feature.
+
+Generate new mock examination questions using:
+
+- Uploaded PYQ documents.
+- Approved question bank.
+- Subject syllabus.
+- Unit information.
+- Examination blueprint.
+- Question patterns.
+- Difficulty distribution.
+
+Requirements:
+
+- Generate academically relevant questions.
+- Match the original examination style.
+- Follow the exact selected mark distribution.
+- Avoid unnecessary repetition.
+- Avoid simply copying previous-year papers.
+- Generate appropriate answer keys.
+- Generate explanations.
+- Generate difficulty classifications.
+- Generate topic classifications.
+
+Use structured JSON output.
+
+Validate all generated questions on the backend.
+
+Validate:
+
+- Number of questions.
+- Mark values.
+- Subject.
+- Question type.
+- Correct answer format.
+- Total marks.
+- Required fields.
+
+Do not save invalid AI output.
+
+Do not display fake AI responses if Gemini fails.
+
+Implement proper error handling, retry limits and timeout handling.
+
+Display meaningful messages when the API is unavailable.
+
+The Gemini API key must be stored only in the backend environment configuration.
+
+Never expose it to the frontend.
+
+Create a ".env.example" file.
+
+---
+
+11. MOCK EXAMINATION INTERFACE
+
+Create a dedicated examination interface.
+
+Features:
+
+- Examination title.
+- Subject information.
+- Countdown timer.
+- Total questions.
+- Maximum marks.
+- Question navigation panel.
+- Previous button.
+- Next button.
+- Mark for Review.
+- Answer selection.
+- Descriptive answer editor.
+- Answered question indicator.
+- Unanswered question indicator.
+- Reviewed question indicator.
+- Automatic answer saving.
+- Submission confirmation.
+- Automatic submission when time expires.
+- Restore saved progress after refresh.
+
+Students should be able to navigate between questions.
+
+Use a clean, distraction-free examination layout.
+
+Prevent accidental submission.
+
+Use server-side validation for submission and time expiration.
+
+Do not trust frontend-provided scores or marks.
+
+---
+
+12. RESULTS AND EVALUATION
+
+After examination submission, show a detailed results page.
+
+Display:
+
+- Student name.
+- Subject.
+- Examination date.
+- Obtained marks.
+- Maximum marks.
+- Percentage.
+- Correct answers.
+- Incorrect answers.
+- Unanswered questions.
+- Time taken.
+- Section-wise performance.
+- Question-wise review.
+
+Show:
+
+- Correct answers.
+- Student answers.
+- Explanations.
+- Marks awarded.
+
+Objective questions must be automatically evaluated by the backend.
+
+Descriptive questions may use Gemini-assisted evaluation with a marking rubric.
+
+Clearly label AI-estimated descriptive marks.
+
+Store all results in PostgreSQL.
+
+Do not allow students to edit results.
+
+---
+
+13. STUDENT PERFORMANCE ANALYTICS
+
+Create a detailed performance page.
+
+Include:
+
+- Overall progress.
+- Subject-wise performance.
+- Test history.
+- Average marks.
+- Highest marks.
+- Accuracy.
+- Strong topics.
+- Weak topics.
+- Weekly performance.
+- Monthly performance.
+- Score trends.
+- Topic improvement.
+
+Use Recharts for professional visualisations.
+
+All analytics must be generated from actual student examination records.
+
+Students must only see their own performance.
+
+---
+
+14. FLOATING AI STUDY ASSISTANT
+
+Create a floating AI study assistant in the bottom-right corner.
+
+The assistant should be compact, professional and expandable.
+
+Features:
+
+- Open and close chat.
+- Ask subject-related doubts.
+- Explain difficult concepts.
+- Provide examples.
+- Summarise topics.
+- Explain incorrect answers after examinations.
+- Help students understand their weak topics.
+- Give study suggestions.
+
+Integrate Gemini through the backend.
+
+Use the student's selected subject as conversational context when appropriate.
+
+Store conversation history securely.
+
+IMPORTANT:
+
+During active examinations, the assistant must not reveal answers to current examination questions or provide assistance that compromises the examination.
+
+The assistant should not dominate the interface.
+
+It is a supporting study tool, not the main product interface.
+
+---
+
+15. ADMIN DASHBOARD
+
+Create a separate professional administrator dashboard.
+
+Admin features:
+
+Student Management
+
+- View students.
+- Search students.
+- View student profiles.
+- View examination history.
+- View performance records.
+- Manage accounts.
+- Activate or deactivate accounts.
+
+Subject Management
+
+- Create subjects.
+- Edit subjects.
+- Delete subjects safely.
+- Manage units.
+- Manage syllabus.
+
+PYQ Management
+
+- Upload PDF.
+- Process PDF.
+- View extracted questions.
+- Review analysis.
+- Approve or reject questions.
+
+Question Bank
+
+- View approved questions.
+- Search questions.
+- Filter by subject.
+- Filter by unit.
+- Filter by mark value.
+- Edit questions.
+- Delete questions.
+
+Mock Test Management
+
+- Generate mock tests.
+- Review generated questions.
+- Publish or reject generated tests.
+- View examination records.
+
+Reports
+
+- Total students.
+- Active students.
+- Total examinations.
+- Average performance.
+- Subject-wise statistics.
+- Student performance reports.
+- Examination activity.
+
+All admin functions must use real backend APIs.
+
+---
+
+16. DATABASE ARCHITECTURE
+
+Use PostgreSQL and Prisma ORM.
+
+Create a complete database schema with appropriate relationships.
+
+Required models:
+
+- User
+- Role
+- Subject
+- Unit
+- Syllabus
+- PYQDocument
+- ExtractedQuestion
+- QuestionBank
+- MockTest
+- TestQuestion
+- ExaminationSession
+- StudentAnswer
+- Result
+- StudentProgress
+- AIConversationHistory
+
+Add:
+
+- Primary keys.
+- Foreign keys.
+- Unique constraints.
+- Indexes.
+- Created timestamps.
+- Updated timestamps.
+- Appropriate cascade or restrict behaviour.
+
+Create proper migrations.
+
+Create a safe database seed script for initial administrator creation.
+
+Avoid duplicate records.
+
+---
+
+17. BACKEND API ARCHITECTURE
+
+Create organised REST APIs.
+
+Separate routes and services for:
+
+- Authentication.
+- Users.
+- Subjects.
+- Units.
+- Syllabus.
+- PYQ documents.
+- AI document processing.
+- Question bank.
+- Mock test generation.
+- Examination sessions.
+- Student answers.
+- Results.
+- Analytics.
+- AI study assistant.
+- Administration.
+
+Implement:
+
+- Authentication middleware.
+- Role authorization middleware.
+- Request validation.
+- Centralised error handling.
+- Proper HTTP status codes.
+- Logging.
+- Rate limiting.
+
+Do not put all backend functionality inside one large file.
+
+Use a modular architecture.
+
+---
+
+18. SECURITY REQUIREMENTS
+
+Implement:
+
+- Secure password hashing.
+- Secure session or JWT handling.
+- Role-based access control.
+- Server-side authorization.
+- Input validation.
+- File upload validation.
+- File-size restrictions.
+- Rate limiting.
+- Secure HTTP headers.
+- CORS configuration.
+- Protection against common injection vulnerabilities.
+- Safe error messages.
+- Environment variables.
+- Secure student data access.
+
+Never expose:
+
+- Gemini API key.
+- Database credentials.
+- JWT secrets.
+- Password hashes.
+- Private student information.
+
+Students must not access other students' records.
+
+Only administrators can access administrative APIs.
+
+---
+
+19. PROJECT STRUCTURE
+
+Create a clean, professional structure.
+
+Example:
+
+LEVEL-UP/
+│
+├── frontend/
+│   ├── src/
+│   ├── public/
+│   ├── components/
+│   ├── pages/
+│   ├── services/
+│   ├── hooks/
+│   ├── layouts/
+│   └── ...
+│
+├── backend/
+│   ├── src/
+│   │   ├── routes/
+│   │   ├── controllers/
+│   │   ├── services/
+│   │   ├── middleware/
+│   │   ├── validators/
+│   │   ├── config/
+│   │   └── ...
+│   └── ...
+│
+├── prisma/
+│   ├── schema.prisma
+│   ├── migrations/
+│   └── seed.ts
+│
+├── uploads/
+├── docs/
+├── .env.example
+├── package.json
+└── README.md
+
+You may improve this structure where necessary.
+
+Do not create unnecessarily complicated architecture.
+
+---
+
+20. TESTING REQUIREMENTS
+
+Before delivery, run and verify:
+
+Frontend
+
+- Dependency installation.
+- TypeScript checks.
+- Production build.
+- Route navigation.
+- Responsive layouts.
+- Form validation.
+- API integration.
+
+Backend
+
+- Dependency installation.
+- TypeScript checks.
+- Server startup.
+- API endpoint tests.
+- Authentication tests.
+- Role permission tests.
+- Database connection.
+- File upload tests.
+- Error handling tests.
+
+AI Integration
+
+- Gemini connection.
+- PDF processing.
+- Question extraction.
+- Structured question generation.
+- JSON validation.
+- API failure handling.
+
+Examination
+
+- Correct question count.
+- Correct marks calculation.
+- Answer saving.
+- Timer.
+- Submission.
+- Auto-submission.
+- Result calculation.
+- Student history.
+
+Fix all errors found during testing.
+
+Do not claim that an external integration works unless it has actually been tested.
+
+If credentials or external services are unavailable, document what remains unverified and provide exact setup instructions.
+
+---
+
+21. FINAL ZIP DELIVERABLE
+
+This is mandatory.
+
+Create an actual downloadable ZIP file named:
+
+"LEVEL_UP_COMPLETE_PROJECT.zip"
+
+The ZIP must contain:
+
+1. Complete frontend.
+2. Complete backend.
+3. Complete API implementation.
+4. Database schema.
+5. Database migrations.
+6. Database seed script.
+7. Gemini AI integration.
+8. Authentication.
+9. Admin dashboard.
+10. Student dashboard.
+11. PYQ upload and analysis.
+12. Question generation.
+13. Examination system.
+14. Results.
+15. Performance analytics.
+16. AI study assistant.
+17. Environment example file.
+18. README.
+19. API documentation.
+20. Setup instructions.
+
+Do not include:
+
+- node_modules.
+- Real API keys.
+- Database passwords.
+- Private credentials.
+- Temporary build files.
+- Unnecessary cache files.
+
+Make sure the ZIP contains all necessary source files.
+
+Verify that the ZIP can be extracted successfully.
+
+Do not merely provide code snippets or a project explanation.
+
+Create the actual ZIP file.
+
+---
+
+22. README AND SETUP GUIDE
+
+Create a detailed README explaining:
+
+1. Project overview.
+2. Technologies used.
+3. Required software.
+4. Installation.
+5. Environment configuration.
+6. PostgreSQL setup.
+7. Prisma migrations.
+8. Admin account creation.
+9. Gemini API configuration.
+10. Backend startup.
+11. Frontend startup.
+12. Production build.
+13. Troubleshooting.
+14. API documentation.
+
+Include all required environment variable names in ".env.example" but never include real secret values.
+
+---
+
+FINAL DEVELOPMENT INSTRUCTIONS
+
+Follow this development order:
+
+PHASE 1:
+Create the project structure and configure dependencies.
+
+PHASE 2:
+Implement PostgreSQL database and Prisma schema.
+
+PHASE 3:
+Implement authentication and role-based security.
+
+PHASE 4:
+Build the backend REST APIs.
+
+PHASE 5:
+Implement Gemini AI integration.
+
+PHASE 6:
+Implement PYQ upload and analysis.
+
+PHASE 7:
+Implement mock examination generation and examination engine.
+
+PHASE 8:
+Implement results and analytics.
+
+PHASE 9:
+Build the complete professional frontend.
+
+PHASE 10:
+Connect every frontend feature to its real backend API.
+
+PHASE 11:
+Test the complete appl
